@@ -1,0 +1,16 @@
+.DealListSection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 250px;
+    max-width: 750px;
+    margin: 32px auto;
+    padding: 32px;
+    background-color: #F3F4F6;
+    border-radius: 5px;
+}
+
+.DealList{
+    display: flex;
+    justify-content: space-between;
+}
